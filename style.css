@@ -1,0 +1,49 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.app {
+  width: 320px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 { margin-bottom: 16px; font-size: 1.4rem; }
+
+.search { display: flex; gap: 8px; margin-bottom: 16px; }
+
+.search input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.search button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4facfe;
+  color: #fff;
+  cursor: pointer;
+}
+
+.card { font-size: 1.1rem; line-height: 1.6; }
+
+.card h2 { font-size: 1.3rem; }
+
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 8px 0;
+}
